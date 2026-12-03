@@ -10,6 +10,7 @@ import {
   Database,
   FlaskConical,
   Github,
+  GitCommitHorizontal,
   Layers3,
   Sparkles,
   Star,
@@ -23,9 +24,9 @@ import { dispatchResearchProjectJump } from "@/lib/research-project-index";
 import { projectDomainHues, projectNavigationItems, projectsPerPage } from "@/data/project-navigation";
 
 const githubProfileStats = [
-  { label: "Repositories", value: "25", icon: Layers3 },
-  { label: "Stars", value: "150", icon: Star },
-  { label: "Followers", value: "☝️", icon: UsersRound },
+  { label: "Repositories", value: "38", icon: Layers3 },
+  { label: "Stars", value: "307", icon: Star },
+  { label: "Contribution", value: "1.74K +", icon: GitCommitHorizontal },
 ] as const;
 
 const timelineIcons = [Cpu, Database, Layers3, Bot, UsersRound, FlaskConical] as const;
