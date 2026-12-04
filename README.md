@@ -1,5 +1,8 @@
 # AI Research Laboratory 🤖
 
+[![Community](https://img.shields.io/badge/Community-AgenticAI--OpenLab-blue)](https://suleynanauir.github.io/AgenticAI-OpenLab/)
+[![Website](https://img.shields.io/badge/Website-Live-brightgreen)](https://suleynanauir.github.io/AgenticAI-OpenLab/)
+
 AI Research Laboratory is a research portfolio, project knowledge base, and visual showcase for Suleynan Aiur's work across AI agents, foundation models, scientific AI, machine learning, reinforcement learning, recommendation systems, and multimodal intelligence.
 
 
